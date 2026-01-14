@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TZI // Sneak Peeks</title>
+
+<style>.seasons{
+  display:flex;
+  gap:8px;
+  padding:12px;
+}
+
+.seasons button{
+  flex:1;
+  background:#14142a;
+  color:#8a8aff;
+  border:1px solid #3f3fff;
+  border-radius:8px;
+  padding:8px;
+  font-family:monospace;
+  font-size:12px;
+}
+
+.seasons button:hover{
+  background:#2a2a55;
+}
+
+.temporada{
+  display:none;
+}
+body{
+  margin:0;
+  font-family: monospace;
+  background:#050509;
+  color:#eaeaff;
+}
+
+header{
+<button onclick="revelarTodos()" style="
+  margin:12px;
+  padding:10px;
+  width:calc(100% - 24px);
+  background:#5a5aff;
+  color:#000;
+  border:none;
+  border-radius:8px;
+  font-family:monospace;
+  font-weight:bold;
+">
+  REVELAR TODOS OS ARQUIVOS
+</button>
+  padding:16px;
+  border-bottom:1px solid #5a5aff;
+}
+
+h1{
+  margin:0;
+  font-size:20px;
+  color:#8a8aff;
+}
+
+.warning{
+  font-size:12px;
+  color:#ff6a6a;
+  margin-top:6px;
+}
+
+.container{
+  padding:14px;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+.card{
+  background:#0f0f1f;
+  border:1px solid #3f3fff;
+  border-radius:10px;
+  padding:12px;
+}
+
+.tag{
+  font-size:11px;
+  background:#5a5aff;
+  color:#000;
+  padding:2px 6px;
+  border-radius:6px;
+  display:inline-block;
+  margin-bottom:6px;
+}
+
+.spoiler{
+  filter: blur(5px);
+  transition: 0.3s;
+}
+
+.spoiler.reveal{
+  filter:none;
+}
+
+footer{
+  text-align:center;
+  font-size:11px;
+  color:#777;
+  padding:10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="seasons">
+  <button onclick="mostrar('t1')">TEMPORADA 1</button>
+  <button onclick="mostrar('t2')">TEMPORADA 2</button>
+  <button onclick="mostrar('t3')">TEMPORADA 3</button>
+  <button onclick="mostrar('t4')">TEMPORADA 4</button>
+</div>
+  <h1>TZI :: ARQUIVOS</h1>
+  <div class="warning">
+    ⚠️ SPOILERS • ACESSO RESTRITO • NÃO DIVULGAR
+  </div>
+</header>
+
+<section class="container">
+<!-- Temporada 1 -->
+<div class="temporada" id="t1">
+  <h2>Temporada 1</h2>
+  <div class="card">
+    <div class="tag sneak">SNEAK PEAK</div>
+    Algo deu errado no início do TZI.
+  </div>
+</div>
+
+<!-- Temporada 2 -->
+<div class="temporada" id="t2">
+  <h2>Temporada 2</h2>
+  <div class="card">
+    <div class="tag conf">CONFIDENCIAL</div>
+    <span class="spoiler">Eliod já sabia da verdade.</span>
+  </div>
+</div>
+ </div>
+
+  <div class="card">
+    <div class="tag">SPOILER</div>
+    <div class="spoiler" onclick="this.classList.toggle('reveal')">
+      Zyphor não surgiu sozinho.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="tag">CONFIDENCIAL</div>
+    <div class="spoiler" onclick="this.classList.toggle('reveal')">
+      Dream Misty foi criada como contenção.
+    </div>
+  </div>
+
+</section>
+
+<footer>
+  TZI ARCHIVES // MOBILE BUILD
+</footer>
+
+</body>
+<script>
+function revelarTodos(){
+  document.querySelectorAll('.spoiler')
+    .forEach(s => s.classList.add('reveal'));
+}
+</script>
+</html>  <a href="codigo.html" class="secret-btn">
+  🔒 ENTRE SE SOUBER O CÓDIGO
